@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Env & editor
+.env
+.env.local
+.DS_Store
+*.log
+.idea/
+.vscode/
